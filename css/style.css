@@ -829,6 +829,69 @@ body {
  .contact-cta .btn:hover{
      background: #fff;
 }
+/********* Sondergut mid section *********/
+.sondergut-highlight {
+    background: #fff;
+    padding: 46px 0 40px;
+}
+.sondergut-highlight .sondergut-copy p {
+    color: #29231B;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+.sondergut-highlight .sondergut-copy p:last-child {
+    margin-bottom: 0;
+}
+.sondergut-highlight .sondergut-quote {
+    margin-top: 36px;
+    padding: 34px 30px;
+    background-image: linear-gradient(to bottom, #6A6D63, #555850);
+}
+.sondergut-highlight .quote-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sondergut-highlight .quote-image-col {
+    display: flex;
+    justify-content: center;
+}
+.sondergut-highlight .quote-image-col img {
+    width: 100%;
+    max-width: 190px;
+    border: 1px solid rgba(255,255,255,0.22);
+}
+.sondergut-highlight .quote-content-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.sondergut-highlight .quote-stars {
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+.sondergut-highlight .quote-content-col h3 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.35;
+    max-width: 950px;
+}
+.sondergut-highlight .quote-person {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+.sondergut-highlight .quote-role {
+    color: #fff;
+    opacity: 0.85;
+    font-size: 14px;
+}
 
 /********* Kontakt page *********/
 .contact-page {
@@ -1584,6 +1647,45 @@ body {
     .contact-page .contact-map iframe {
         min-height: 240px;
     }
+   .sondergut-highlight {
+       padding: 32px 0 28px;
+   }
+   .sondergut-highlight .sondergut-copy p {
+       font-size: 14px;
+       line-height: 1.8;
+       margin-bottom: 18px;
+   }
+   .sondergut-highlight .sondergut-quote {
+       margin-top: 24px;
+       padding: 18px 16px;
+   }
+   .sondergut-highlight .quote-row {
+       display: block;
+   }
+   .sondergut-highlight .quote-content-col {
+       align-items: flex-start;
+   }
+   .sondergut-highlight .quote-image-col img {
+       max-width: 150px;
+       margin-bottom: 16px;
+   }
+   .sondergut-highlight .quote-stars {
+       font-size: 18px;
+       margin-bottom: 10px;
+       letter-spacing: 3px;
+   }
+   .sondergut-highlight .quote-content-col h3 {
+       font-size: 26px;
+       line-height: 1.4;
+       margin-bottom: 10px;
+   }
+   .sondergut-highlight .quote-person {
+       font-size: 16px;
+       margin-bottom: 2px;
+   }
+   .sondergut-highlight .quote-role {
+       font-size: 13px;
+   }
     /****** Personal-protection ***/
     /***** Property-plant *****/
      .personenschutz-section .breadcrumb-custom {
@@ -1763,6 +1865,27 @@ body {
         height: 100%;
         min-height: 460px;
     }
+   .sondergut-highlight .sondergut-copy p {
+       font-size: 15px;
+       line-height: 1.8;
+   }
+   .sondergut-highlight .sondergut-quote {
+       padding: 24px 20px;
+   }
+   .sondergut-highlight .quote-stars {
+       font-size: 20px;
+       letter-spacing: 4px;
+   }
+   .sondergut-highlight .quote-content-col h3 {
+       font-size: 32px;
+       line-height: 1.35;
+   }
+   .sondergut-highlight .quote-person {
+       font-size: 18px;
+   }
+   .sondergut-highlight .quote-role {
+       font-size: 14px;
+   }
     /****** Personal-protection ***/
      .familien-section .property-card{
          padding: 26px 10px;
