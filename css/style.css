@@ -680,6 +680,12 @@ body {
      height: auto;
      display: block;
 }
+@media (min-width: 768px) {
+    .bewaffneter-page .image-wrapper.hidden-xs img {
+        max-height: 548px;
+        object-fit: cover;
+    }
+}
  .familien-section {
      padding: 70px 0;
      background: #F2F1EE;
@@ -756,6 +762,29 @@ body {
      font-weight: 600;
      color: #29231B;
      margin: 0;
+}
+/* Equal-height boxes for protection detail pages */
+.protection-equal-grid .service-box-wrapper .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.protection-equal-grid .service-box-wrapper .row > [class*="col-"] {
+    display: flex;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.protection-equal-grid .service-box-wrapper .row + .row {
+    margin-top: 25px;
+}
+.protection-equal-grid .service-box-wrapper .service-box {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
 }
  .contact-cta{
      background-image: linear-gradient(to bottom, #6A6D63, #555850);
@@ -1494,6 +1523,18 @@ body {
     }
      .familien-section .service-box{
          padding: 20px 15px;
+    }
+    .protection-equal-grid .service-box-wrapper .row {
+        display: block;
+    }
+    .protection-equal-grid .service-box-wrapper .row > [class*="col-"] {
+        display: block;
+    }
+    .protection-equal-grid .service-box-wrapper .service-box {
+        margin-bottom: 15px;
+    }
+    .protection-equal-grid .service-box-wrapper .row:last-child > [class*="col-"]:last-child .service-box {
+        margin-bottom: 0;
     }
      .contact-cta .cta-flex {
          display: block;
