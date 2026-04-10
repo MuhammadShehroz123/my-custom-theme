@@ -608,7 +608,8 @@ body {
 }
  .cta-right img {
      width: 100%;
-     min-height: 350px;
+    height: 350px;
+    min-height: 0;
      object-fit: cover;
 }
 /********* Personal protection for individuals *********/
@@ -837,7 +838,7 @@ body {
 }
 .contact-page .contact-form-box {
     border: 1px solid #d4d4d2;
-    background: #f5f5f4;
+    background: #fff;
     padding: 20px;
 }
 .contact-page .contact-form-box h2 {
@@ -893,18 +894,22 @@ body {
 }
 .contact-page .contact-info-box {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     margin-bottom: 14px;
     background: #ffffff;
     border: 1px solid #dddddb;
     padding: 14px 16px;
     min-height: 78px;
+    gap: 14px;
 }
 .contact-page .contact-info-box i {
-    width: 30px;
+    width: 32px;
     color: #29231b;
-    font-size: 20px;
-    margin-top: 2px;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
 }
 .contact-page .contact-info-box h4 {
     margin: 0 0 5px;
@@ -975,6 +980,25 @@ body {
      border-bottom: 2px solid #D2D2D1;
      padding-bottom: 40px;
 }
+
+.jobs-section .header-row {
+    margin-top: 8px;
+}
+.jobs-section .jobs-top-divider {
+    position: relative;
+    margin-top: 32px;
+    padding-top: 25px;
+}
+.jobs-section .jobs-top-divider:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    border-top: 2px solid #D2D2D1;
+}
+
  .jobs-section .small-label {
      font-size: 20px;
      font-family: "Ubuntu Mono", monospace;
@@ -1063,6 +1087,8 @@ body {
      border: 1px solid #D2D2D1;
      padding: 25px;
      background: #fff;
+    margin-left: 0;
+    margin-right: 0;
 }
  .jobs-section .bottom-row h4{
      color: #29231B;
@@ -1393,6 +1419,15 @@ body {
          width: 100%;
          margin: 0;
     }
+   .cta-right img {
+       height: 370px;
+       min-height: 0;
+       margin-top: 14px;
+       object-fit: cover;
+   }
+    .cta-right {
+        padding: 0;
+    }
      .cta-left {
          padding: 40px 20px;
     }
@@ -1545,6 +1580,9 @@ body {
     }
      .jobs-section .apply-btn {
          font-size: 20px;
+    }
+    .jobs-section .job-card {
+        margin-top: 14px;
     }
      .jobs-section .bottom-row{
          padding: 10px 10px;
