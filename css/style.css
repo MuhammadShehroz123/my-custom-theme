@@ -566,9 +566,6 @@ body {
      background: #F2F1EE;
 }
 /* WRAPPER */
- .cta-wrapper {
-     width: 100%;
-}
 /* LEFT SIDE */
  .cta-left {
      background: #fff;
@@ -625,6 +622,7 @@ body {
      letter-spacing: 1px;
      font-family: "Ubuntu Mono", monospace;
      font-weight: 400;
+     text-transform: uppercase;
 }
  .personenschutz-section .breadcrumb-custom strong{
      color: #29231B;
@@ -813,6 +811,166 @@ body {
     }
 }
 /********* Personal protection for individuals *********/
+/********* property-plants-industrial *********/
+ .familien-section .property-card{
+     border: 2px solid #D2D2D1;
+     background: #fff;
+     padding: 26px 30px;
+     height: 100%;
+}
+ .row-eq-height {
+     display: flex;
+     flex-wrap: wrap;
+}
+ .familien-section .property-card img{
+     width: 100%;
+}
+ .familien-section .property-card h4{
+     font-weight: 600;
+     color: #29231B;
+     font-size: 20px;
+     padding-top: 15px;
+     padding-bottom: 10px;
+}
+ .familien-section .property-card p{
+     color: #29231B99;
+     font-weight: 500;
+     font-size: 14px;
+     line-height: 180%;
+}
+/********* property-plants-industrial *********/
+/********* Job Offer *********/
+ .jobs-section {
+     padding: 70px 0;
+     background: #F2F1EE;
+     border-bottom: 2px solid #D2D2D1;
+     padding-bottom: 40px;
+}
+ .jobs-section .small-label {
+     font-size: 20px;
+     font-family: "Ubuntu Mono", monospace;
+     color: #29231B;
+     margin-bottom: 5px;
+}
+ .jobs-section .small-label .dot {
+     display: inline-block;
+     width: 12px;
+     height: 12px;
+     background: #6c6f63;
+     margin-right: 0px;
+}
+ .jobs-section .main-title {
+     font-size: 48px;
+     font-weight: 600;
+     color: #29231B;
+}
+ .jobs-section .job-title {
+     font-size: 16px;
+     margin-top: 40px;
+     font-weight: 600;
+     color: #29231B;
+}
+/* Boxes */
+ .jobs-section .info-box {
+     border: 1px solid #D2D2D1;
+     padding: 20px 30px;
+     margin-bottom: 0;
+     background: #fff;
+}
+ .jobs-section .info-box h3 {
+     margin-top: 0;
+     margin-bottom: 30px;
+     color: #29231B;
+     font-weight: 600;
+     font-size: 32px;
+}
+ .jobs-section .info-box ul {
+     padding-left: 0;
+     margin-bottom: 0 !important;
+     list-style: none;
+}
+ .jobs-section .info-box ul li {
+     margin-bottom: 18px;
+     color: #29231B;
+     font-weight: 600;
+     align-items: center;
+     display: flex;
+     font-size: 14px;
+}
+ .jobs-section .info-box ul li span {
+     color: #fff;
+     background: #29231B;
+     width: 24px;
+     height: 24px;
+     border-radius: 20px;
+     text-align: center;
+     padding-top: 5px;
+     margin-right: 15px;
+}
+/* Right card */
+ .jobs-section .job-card {
+     position: relative;
+     background: #fff;
+     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+ .jobs-section .apply-btn {
+     display: block;
+     width: 100%;
+     background: #7a7f72;
+     color: #FAFAFA;
+     border-radius: 0;
+     text-align: center;
+     padding: 16px;
+     font-size: 24px;
+     font-weight: 700;
+}
+ .jobs-section .apply-btn:hover {
+     background: #5f6358;
+     color: #fff;
+}
+/* Bottom row */
+ .jobs-section .bottom-row {
+     margin-top: 40px;
+     border: 1px solid #D2D2D1;
+     padding: 25px;
+     background: #fff;
+}
+ .jobs-section .bottom-row h4{
+     color: #29231B;
+     font-size: 24px;
+     font-weight: 600;
+}
+ .jobs-section .bottom-row p{
+     color: #29231B;
+     font-size: 16px;
+     font-weight: 600;
+}
+ .jobs-section .contact-box {
+     display: flex;
+     align-items: center;
+     background: #F2F1EE;
+     padding: 15px 15px;
+}
+ .jobs-section .icon-box {
+     width: 70px;
+     height: 70px;
+     background: #7E8374;
+     color: #fff;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 24px;
+     margin-right: 10px;
+}
+ .jobs-section .icon-box-text {
+     color:#29231B;
+     font-weight: 600;
+     font-size: 18px;
+}
+ .jobs-section .icon-box-text strong{
+     font-size: 24px;
+}
+/********* Job Offer *********/
 /******* Footer ********/
 /* FOOTER */
  .footer {
@@ -1195,6 +1353,68 @@ body {
          padding: 20px 10px;
     }
     /****** Personal-protection ***/
+    /***** Property-plant *****/
+     .personenschutz-section .breadcrumb-custom {
+         font-size: 14px;
+         letter-spacing: 0;
+    }
+     .personenschutz-section .btn-contact{
+         font-size: 15px;
+    }
+     .familien-section .property-card{
+         padding: 26px 15px;
+         height: auto;
+         margin-bottom: 15px;
+    }
+    /**** Property-plant *****/
+    /***** Job Offer *****/
+     .jobs-section .small-label {
+         font-size: 14px;
+    }
+     .jobs-section .main-title {
+         font-size: 24px;
+         margin-bottom: 25px;
+    }
+     .jobs-section .job-title{
+         font-size: 14px;
+         text-align: left;
+    }
+     .jobs-section .info-box h3{
+         font-size: 20px;
+         margin-bottom: 20px;
+    }
+     .jobs-section .info-box{
+         padding: 20px 15px;
+         padding-bottom: 5px;
+    }
+     .jobs-section .apply-btn {
+         font-size: 20px;
+    }
+     .jobs-section .bottom-row{
+         padding: 10px 10px;
+         margin: 0;
+         margin-top: 40px;
+    }
+     .jobs-section .bottom-row h4{
+         font-size: 18px;
+         margin-bottom: 20px;
+    }
+     .jobs-section .bottom-row p{
+         font-size: 14px;
+    }
+     .jobs-section .contact-box{
+         margin-top: 25px;
+    }
+     .jobs-section .icon-box-text strong {
+         font-size: 16px;
+    }
+     .jobs-section .icon-box-text{
+         font-size: 14px;
+    }
+     .jobs-section .icon-box{
+         height: 55px;
+    }
+    /*** Job Offer *******/
 }
  @media (min-width: 768px) and (max-width: 991px){
      .hero-content{
@@ -1299,6 +1519,55 @@ body {
          font-size: 14px;
     }
     /****** Personal-protection ***/
+     .familien-section .property-card{
+         padding: 26px 10px;
+    }
+     .familien-section .property-card h4{
+         padding-top: 10px;
+         padding-bottom: 5px;
+    }
+     .row-eq-height .col-sm-4{
+         padding: 0 10px !important;
+    }
+    /******** Job Offer *****/
+     .jobs-section .main-title {
+         font-size: 32px;
+    }
+     .jobs-section .small-label {
+         font-size: 16px;
+    }
+     .jobs-section .job-title {
+         font-size: 14px;
+    }
+     .jobs-section .info-box{
+         padding: 15px 16px;
+         padding-bottom: 5px;
+    }
+     .jobs-section .info-box h3{
+         font-size: 22px;
+         margin-bottom: 15px;
+    }
+     .jobs-section .info-box ul li span{
+         margin-right: 10px;
+    }
+     .jobs-section .bottom-row{
+         padding: 20px 10px;
+    }
+     .jobs-section .bottom-row h4{
+         font-size: 20px;
+    }
+     .jobs-section .icon-box-text strong {
+         font-size: 20px;
+    }
+     .jobs-section .icon-box-text strong {
+         font-size: 16px;
+    }
+     .jobs-section .icon-box-text{
+         font-size: 14px;
+    }
+     .jobs-section .bottom-row p{
+         font-size: 14px;
+    }
 }
  @media (min-width: 992px) and (max-width: 1199px){
      .service-box .icon {
@@ -1353,6 +1622,15 @@ body {
     }
      .familien-section .service-box p {
          font-size: 14px;
+    }
+     .familien-section .property-card{
+         padding: 26px 15px;
+    }
+     .jobs-section .icon-box-text{
+         font-size: 13px;
+    }
+     .jobs-section .bottom-row{
+         padding: 20px;
     }
 }
  @media (min-width: 1480px) and (max-width: 5120px){
