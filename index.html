@@ -1,493 +1,583 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-   <head>
-      <title>EX MIL</title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-      <meta charset="UTF-8">
-      <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-      <link rel="stylesheet" type="text/css" href="css/style.css" />
-      <link rel="stylesheet" type="text/css" href="css/font-awesome.css" />
-      <link rel="stylesheet" type="text/css" href="css/animate.css" />
-      <link rel="stylesheet" type="text/css" href="css/hover.css" />
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-   </head>
-   <body>
-      <!-- HEADER -->
-      <div class="header">
-         <div class="container">
-            <div class="header-flex">
-               <div class="logo">
-                  <img src="images/logo.png" alt="">
-               </div>
-               <div>
-                  <a href="kontakt.html" class="contact-btn hvr-sink">Kontakt</a>
-                  <div class="menu-toggle" id="menuToggle">
-                     <span></span>
-                     <span></span>
-                     <span></span>
-                  </div>
-               </div>
+  <head>
+    <title>EX MIL</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.css" />
+    <link rel="stylesheet" type="text/css" href="css/animate.css" />
+    <link rel="stylesheet" type="text/css" href="css/hover.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <div class="container">
+        <div class="header-flex">
+          <div class="logo">
+            <img src="images/logo.png" alt="" />
+          </div>
+          <div>
+            <a href="kontakt.html" class="contact-btn hvr-sink">Kontakt</a>
+            <div class="menu-toggle" id="menuToggle">
+              <span></span>
+              <span></span>
+              <span></span>
             </div>
-            <!-- header-flex -->
-         </div>
-         <!-- container -->
+          </div>
+        </div>
+        <!-- header-flex -->
       </div>
+      <!-- container -->
+    </div>
 
-       <!-- MENU -->
-      <div class="full-menu" id="menu">
-         <div class="menu-title">PERSONENSCHUTZ</div>
-         <div class="menu-item"><img src="images/menu-icon1.png" alt=""> Personenschutz für Privatpersonen & Familien</div>
-         <div class="menu-item"><img src="images/menu-icon2.png" alt=""> Personenschutz für Unternehmen</div>
-         <div class="menu-item"><img src="images/menu-icon3.png" alt=""> Bewaffneter Personenschutz</div>
-         <div class="menu-item"><img src="images/menu-icon4.png" alt=""> Begleitschutz</div>
-         <div class="menu-title">Rüstungsindustrie & KRITIS</div>
-         <div class="menu-item"><img src="images/menu-icon5.png" alt=""> Personenschutz für Führungskräfte</div>
-         <div class="menu-item"><img src="images/menu-icon6.png" alt=""> Physische Penetrationstests</div>
-         <div class="menu-item"><img src="images/menu-icon7.png" alt=""> Begleitschutz für Sondergut</div>
-         <div class="menu-title">Separatwachdienst</div>
-         <div class="menu-item"><img src="images/menu-icon8.png" alt=""> Sicherheitsberatung</div>
-         <div class="menu-item"><img src="images/menu-icon9.png" alt=""> Objekt-, Werk- und  Industrieschutz</div>
-         <div class="menu-item"><img src="images/menu-icon10.png" alt=""> Event Security</div>
-         <div class="menu-title">Uber Uns</div>
-         <div class="menu-item"><img src="images/menu-icon11.png" alt=""> Über Uns</div>
-         <div class="menu-item"><img src="images/menu-icon12.png" alt=""> Qualitätsstandards</div>
-         <div class="menu-title">KARRIERE</div>
-         <div class="menu-item"><img src="images/menu-icon13.png" alt=""> Stellenangebote</div>
-         <div class="menu-item"><img src="images/menu-icon14.png" alt=""> Ausbildungsangebot</div>
+    <!-- MENU -->
+    <div class="full-menu" id="menu">
+      <div class="menu-title">PERSONENSCHUTZ</div>
+      <div class="menu-item">
+        <img src="images/menu-icon1.png" alt="" /> Personenschutz für
+        Privatpersonen & Familien
       </div>
-      <!-- sidebar -->
-      <!-- HERO -->
-      <section class="hero">
-         <div class="hero-content">
-            <h1 class="wow fadeInDown">PERSONENSCHUTZ</h1>
-            <p class="wow fadeInUp" data-wow-delay="0.2s">Unsere Kernkompetenz ist der bewaffnete Personenschutz und die damit verbundenen Aufgaben. EX-MIL GmbH bietet Ihnen bundesweit bewaffneten Personenschutz auf behördlicher Basis angepasst an die wirtschaftlichen Bedingungen. Professionell und präzise.</p>
-            <a href="#" class="btn hvr-sink wow fadeInDown">MEHR ERFAHREN</a>
-         </div>
-      </section>
-     
-      <section class="stats-section">
-         <div class="container">
-            <div class="section-title text-center wow fadeInUp">
-               <span class="dot"></span>
-               HIGH-PERFORMING PEOPLE ACROSS THE CONTINENT
+      <div class="menu-item">
+        <img src="images/menu-icon2.png" alt="" /> Personenschutz für
+        Unternehmen
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon3.png" alt="" /> Bewaffneter Personenschutz
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon4.png" alt="" /> Begleitschutz
+      </div>
+      <div class="menu-title">Rüstungsindustrie & KRITIS</div>
+      <div class="menu-item">
+        <img src="images/menu-icon5.png" alt="" /> Personenschutz für
+        Führungskräfte
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon6.png" alt="" /> Physische Penetrationstests
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon7.png" alt="" /> Begleitschutz für Sondergut
+      </div>
+      <div class="menu-title">Separatwachdienst</div>
+      <div class="menu-item">
+        <img src="images/menu-icon8.png" alt="" /> Sicherheitsberatung
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon9.png" alt="" /> Objekt-, Werk- und
+        Industrieschutz
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon10.png" alt="" /> Event Security
+      </div>
+      <div class="menu-title">Uber Uns</div>
+      <div class="menu-item">
+        <img src="images/menu-icon11.png" alt="" /> Über Uns
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon12.png" alt="" /> Qualitätsstandards
+      </div>
+      <div class="menu-title">KARRIERE</div>
+      <div class="menu-item">
+        <img src="images/menu-icon13.png" alt="" /> Stellenangebote
+      </div>
+      <div class="menu-item">
+        <img src="images/menu-icon14.png" alt="" /> Ausbildungsangebot
+      </div>
+    </div>
+    <!-- sidebar -->
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="wow fadeInDown">PERSONENSCHUTZ</h1>
+        <p class="wow fadeInUp" data-wow-delay="0.2s">
+          Unsere Kernkompetenz ist der bewaffnete Personenschutz und die damit
+          verbundenen Aufgaben. EX-MIL GmbH bietet Ihnen bundesweit bewaffneten
+          Personenschutz auf behördlicher Basis angepasst an die
+          wirtschaftlichen Bedingungen. Professionell und präzise.
+        </p>
+        <a href="#" class="btn hvr-sink wow fadeInDown">MEHR ERFAHREN</a>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="container">
+        <div class="section-title text-center wow fadeInUp">
+          <span class="dot"></span>
+          HIGH-PERFORMING PEOPLE ACROSS THE CONTINENT
+        </div>
+        <div class="row stats-row wow fadeInUp" data-wow-delay="0.2s">
+          <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
+            <h2>25+ <span>Jahre</span></h2>
+            <p>Erfahrung in der Sicherheitsbranche</p>
+          </div>
+          <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
+            <h2>23+ <span>Jahre</span></h2>
+            <p>Erfahrung im Personenschutz</p>
+          </div>
+          <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
+            <h2>500+</h2>
+            <p class="mt">Einsätze im Personenschutz</p>
+          </div>
+          <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
+            <h2>100%</h2>
+            <p class="mt">Erfolgsquote</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- stats -->
+    <!-- tabs-section -->
+    <section class="services-section">
+      <div class="container">
+        <!-- Top Label -->
+        <div class="text-center section-label wow fadeInUp">
+          <span class="dot"></span> LEISTUNGEN
+        </div>
+        <!-- Heading -->
+        <h2 class="text-center main-title wow fadeInDown">
+          Unsere Leistungen im Überblick
+        </h2>
+        <p class="text-center subtitle wow fadeInUp" data-wow-delay="0.2s">
+          Wir entwickeln individuelle Schutzkonzepte und setzen sie mit
+          eingespielten Teams um. Ein Auszug unserer Schwerpunkte:
+        </p>
+        <!-- Tabs -->
+        <div class="text-center">
+          <ul class="nav nav-tabs custom-tabs text-center">
+            <li class="active">
+              <a href="#tab1" data-toggle="tab">PERSONENSCHUTZ</a>
+            </li>
+            <li>
+              <a href="#tab2" data-toggle="tab">RÜSTUNGSINDUSTRIE & KRITIS</a>
+            </li>
+            <li>
+              <a href="#tab3" data-toggle="tab">SEPARATWACHDIENST</a>
+            </li>
+          </ul>
+        </div>
+        <!-- Tab Content -->
+        <div class="tab-content">
+          <!-- TAB 1 -->
+          <div class="tab-pane fade in active" id="tab1">
+            <div class="row service-grid">
+              <div class="col-sm-6">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab1-icon1.png" alt="" />
+                  </div>
+                  <h4>Personenschutz für Privatpersonen & Familien</h4>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab1-icon2.png" alt="" />
+                  </div>
+                  <h4>Personenschutz für Unternehmen</h4>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab1-icon3.png" alt="" />
+                  </div>
+                  <h4>Bewaffneter Personenschutz</h4>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab1-icon4.png" alt="" />
+                  </div>
+                  <h4>Begleitschutz</h4>
+                </div>
+              </div>
             </div>
-            <div class="row stats-row wow fadeInUp" data-wow-delay="0.2s">
-               <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
-                  <h2>25+ <span>Jahre</span></h2>
-                  <p>Erfahrung in der Sicherheitsbranche</p>
-               </div>
-               <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
-                  <h2>23+ <span>Jahre</span></h2>
-                  <p>Erfahrung im Personenschutz</p>
-               </div>
-               <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
-                  <h2>500+</h2>
-                  <p class="mt">Einsätze im Personenschutz</p>
-               </div>
-               <div class="col-xs-6 col-sm-6 col-md-3 stat-box">
-                  <h2>100%</h2>
-                  <p class="mt">Erfolgsquote</p>
-               </div>
+          </div>
+          <!-- TAB 2 -->
+          <div class="tab-pane fade" id="tab2">
+            <div class="row service-grid">
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab2-icon1.png" alt="" />
+                  </div>
+                  <h4>Personenschutz für Führungskräfte</h4>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab2-icon2.png" alt="" />
+                  </div>
+                  <h4>Physische Penetrationstests</h4>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab2-icon3.png" alt="" />
+                  </div>
+                  <h4>Begleitschutz für Sondergut</h4>
+                </div>
+              </div>
             </div>
-         </div>
-      </section>
-      <!-- stats -->
-      <!-- tabs-section -->
-      <section class="services-section">
-         <div class="container">
-            <!-- Top Label -->
-            <div class="text-center section-label wow fadeInUp">
-               <span class="dot"></span> LEISTUNGEN
+            <!-- row -->
+          </div>
+          <!-- TAB 3 -->
+          <div class="tab-pane fade" id="tab3">
+            <div class="row service-grid">
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab3-icon1.png" alt="" />
+                  </div>
+                  <h4>Sicherheitsberatung</h4>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab3-icon2.png" alt="" />
+                  </div>
+                  <h4>Objekt-, Werk- und Industrieschutz</h4>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="service-box">
+                  <div class="icon">
+                    <img src="images/tab3-icon3.png" alt="" />
+                  </div>
+                  <h4>Event Security</h4>
+                </div>
+              </div>
             </div>
-            <!-- Heading -->
-            <h2 class="text-center main-title wow fadeInDown">Unsere Leistungen im Überblick</h2>
-            <p class="text-center subtitle wow fadeInUp" data-wow-delay="0.2s">
-               Wir entwickeln individuelle Schutzkonzepte und setzen sie mit eingespielten Teams um. Ein Auszug unserer Schwerpunkte:
-            </p>
-            <!-- Tabs -->
-            <div class="text-center">
-               <ul class="nav nav-tabs custom-tabs text-center">
-                  <li class="active">
-                     <a href="#tab1" data-toggle="tab">PERSONENSCHUTZ</a>
-                  </li>
-                  <li>
-                     <a href="#tab2" data-toggle="tab">RÜSTUNGSINDUSTRIE & KRITIS</a>
-                  </li>
-                  <li>
-                     <a href="#tab3" data-toggle="tab">SEPARATWACHDIENST</a>
-                  </li>
-               </ul>
-            </div>
-            <!-- Tab Content -->
-            <div class="tab-content">
-               <!-- TAB 1 -->
-               <div class="tab-pane fade in active" id="tab1">
-                  <div class="row service-grid">
-                     <div class="col-sm-6">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab1-icon1.png" alt="">
-                           </div>
-                           <h4>Personenschutz für Privatpersonen & Familien</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-6">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab1-icon2.png" alt="">
-                           </div>
-                           <h4>Personenschutz für Unternehmen</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-6">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab1-icon3.png" alt="">
-                           </div>
-                           <h4>Bewaffneter Personenschutz</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-6">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab1-icon4.png" alt="">
-                           </div>
-                           <h4>Begleitschutz</h4>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- TAB 2 -->
-               <div class="tab-pane fade" id="tab2">
-                  <div class="row service-grid">
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab2-icon1.png" alt="">
-                           </div>
-                           <h4>Personenschutz für Führungskräfte</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab2-icon2.png" alt="">
-                           </div>
-                           <h4>Physische Penetrationstests</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab2-icon3.png" alt="">
-                           </div>
-                           <h4>Begleitschutz für Sondergut</h4>
-                        </div>
-                     </div>
-                  </div>
-                  <!-- row -->
-               </div>
-               <!-- TAB 3 -->
-               <div class="tab-pane fade" id="tab3">
-                  <div class="row service-grid">
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab3-icon1.png" alt="">
-                           </div>
-                           <h4>Sicherheitsberatung</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab3-icon2.png" alt="">
-                           </div>
-                           <h4>Objekt-, Werk- und  Industrieschutz</h4>
-                        </div>
-                     </div>
-                     <div class="col-sm-4">
-                        <div class="service-box">
-                           <div class="icon">
-                              <img src="images/tab3-icon3.png" alt="">
-                           </div>
-                           <h4>Event Security</h4>
-                        </div>
-                     </div>
-                  </div>
-                  <!-- row -->
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- tabs-section -->
-      <!-- quality-section -->
-      <section class="quality-section">
-         <div class="container">
-            <div class="row">
-               <!-- LEFT SIDE -->
-               <div class="col-md-6 col-sm-7 wow fadeInRight">
-                  <!-- Top Row -->
-                  <div class="row top-boxes">
-                     <!-- Quote -->
-                     <div class="col-xs-6">
-                        <div class="quote-box">
-                           <p class="quote-text">
-                              „Unserer Auffassung nach ist Qualität das beste Geschäftsmodell!"
-                           </p>
-                           <div class="quote-author">
-                              <strong>ALLEN SIMONIAN</strong><br>
-                              <span>Ex-Mil GmbH Geschäftsführer</span>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image -->
-                     <div class="col-xs-6">
-                        <div class="image-box">
-                           <img src="images/Allen.png" class="img-responsive" alt="">
-                        </div>
-                     </div>
-                  </div>
-                  <!-- Logos -->
-                  <div class="logo-box">
-                     <img src="images/client-logos.png" alt="">
-                  </div>
-               </div>
-               <!-- RIGHT SIDE -->
-               <div class="col-md-6 col-sm-5 content-side wow fadeInLeft">
-                  <div class="section-label">
-                     <span class="dot"></span> QUALITÄTSANSPRUCH
-                  </div>
-                  <h2 class="title">Unser Qualitätsanspruch</h2>
-                  <p class="desc">
-                     Als erfahrener und zuverlässiger Anbieter von Sicherheitsdienstleistungen bieten wir 
-                     unseren Kunden maßgeschneiderte Lösungen für den Personenschutz und Objektschutz an. 
-                     Hierfür setzen wir stets qualifiziertes und behördlich überprüftes Personal ein.
+            <!-- row -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- tabs-section -->
+    <!-- quality-section -->
+    <section class="quality-section">
+      <div class="container">
+        <div class="row">
+          <!-- LEFT SIDE -->
+          <div class="col-md-6 col-sm-7 wow fadeInRight">
+            <!-- Top Row -->
+            <div class="row top-boxes">
+              <!-- Quote -->
+              <div class="col-xs-6">
+                <div class="quote-box">
+                  <p class="quote-text">
+                    „Unserer Auffassung nach ist Qualität das beste
+                    Geschäftsmodell!"
                   </p>
-                  <a href="#" class="btn btn-custom hvr-sink">MEHR ERFAHREN</a>
-               </div>
+                  <div class="quote-author">
+                    <strong>ALLEN SIMONIAN</strong><br />
+                    <span>Ex-Mil GmbH Geschäftsführer</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Image -->
+              <div class="col-xs-6">
+                <div class="image-box">
+                  <img src="images/Allen.png" class="img-responsive" alt="" />
+                </div>
+              </div>
             </div>
-         </div>
-      </section>
-      <!-- quality-section -->
-      <!-- company-section -->
-      <section class="company-section">
-         <div class="container">
+            <!-- Logos -->
+            <div class="logo-box">
+              <img src="images/client-logos.png" alt="" />
+            </div>
+          </div>
+          <!-- RIGHT SIDE -->
+          <div class="col-md-6 col-sm-5 content-side wow fadeInLeft">
+            <div class="section-label">
+              <span class="dot"></span> QUALITÄTSANSPRUCH
+            </div>
+            <h2 class="title">Unser Qualitätsanspruch</h2>
+            <p class="desc">
+              Als erfahrener und zuverlässiger Anbieter von
+              Sicherheitsdienstleistungen bieten wir unseren Kunden
+              maßgeschneiderte Lösungen für den Personenschutz und Objektschutz
+              an. Hierfür setzen wir stets qualifiziertes und behördlich
+              überprüftes Personal ein.
+            </p>
+            <a href="#" class="btn btn-custom hvr-sink">MEHR ERFAHREN</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- quality-section -->
+    <!-- company-section -->
+    <section class="company-section">
+      <div class="container">
+        <div class="row">
+          <!-- LEFT IMAGES -->
+          <div class="col-md-6 col-sm-6 wow fadeInRight">
+            <div class="image-grid">
+              <img
+                src="images/our-company.png"
+                class="img-responsive img-top"
+                alt=""
+              />
+            </div>
+          </div>
+          <!-- RIGHT CONTENT -->
+          <div class="col-md-6 col-sm-6 wow fadeInLeft">
+            <div class="content-box">
+              <div class="section-label">
+                <span class="dot"></span> UNTERNEHMEN
+              </div>
+              <h2>Unser Unternehmen</h2>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Zertifiziert gem. DIN EN
+                ISO 9001:2015 Qualitätsmanagement
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Dienstleistungsausübung
+                angelehnt an DIN ISO EN 77200 Standard für
+                Sicherheitsdienstleister
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Dienstleistungsausübung
+                angelehnt an DIN ISO EN 45001 Arbeitsschutzmaßnahmen
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> IHK- Ausbildungsbetrieb
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- company-section -->
+    <!-- team-section -->
+    <section class="team-section">
+      <div class="container">
+        <div class="row">
+          <!-- LEFT CONTENT -->
+          <div class="col-md-6 col-sm-6 wow fadeInRight">
+            <div class="team-content">
+              <div class="section-label">
+                <span class="dot"></span> MITARBEITER
+              </div>
+              <h2>Unsere Mitarbeiter</h2>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Erweitertes
+                Führungszeugnis
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Behördlich registriert
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Mindestqualifiziert gem.
+                §34a GewO
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Ersthelfer im
+                Sanitätsdienst
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Brandschutz- und
+                Evakuierungshelfer
+              </div>
+              <div class="info-item">
+                <img src="images/checks.svg" alt="" /> Waffenträger überprüft
+                durch Waffenbehörde
+              </div>
+            </div>
+          </div>
+          <!-- RIGHT IMAGES -->
+          <div class="col-md-6 col-sm-6 wow fadeInLeft">
+            <div class="image-wrapper">
+              <!-- BIG IMAGE -->
+              <div class="img-main">
+                <img
+                  src="images/our-employees.png"
+                  class="img-responsive"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- team-section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="row cta-wrapper wow fadeInDown">
+          <!-- LEFT CONTENT -->
+          <div class="col-md-5 col-sm-6 cta-left">
+            <div class="cta-content">
+              <h2>Persönliche Beratung</h2>
+              <p>
+                Sind Sie an unseren Dienstleistungen interessiert und möchten
+                eine maßgeschneiderte Lösung? Kontaktieren Sie uns, wir beraten
+                Sie gerne!
+              </p>
+              <a href="#" class="btn cta-btn hvr-sink">KONTAKTIEREN</a>
+            </div>
+          </div>
+          <!-- RIGHT IMAGE -->
+          <div class="col-md-7 col-sm-6 cta-right">
+            <img
+              src="images/personal-advice.png"
+              class="img-responsive"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA Section -->
+    <footer class="footer">
+      <div class="container">
+        <!-- TOP -->
+        <div class="footer-top wow fadeInUp">
+          <div class="row">
+            <!-- LOGO -->
+            <div class="col-xs-6 col-md-6 col-sm-6">
+              <div class="logo">
+                <img src="images/logo.png" alt="" />
+              </div>
+            </div>
+            <!-- SOCIAL -->
+            <div class="col-xs-6 col-md-6 col-sm-6 text-right social-icons">
+              <a href="#"><i class="fa fa-linkedin-square"></i></a>
+              <a href="#"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <!-- LINKS -->
+        <div class="row footer-links">
+          <div class="col-md-3 col-sm-4 wow fadeInUp">
+            <h4>PERSONENSCHUTZ</h4>
+            <ul>
+              <li>
+                <a href="#">Personenschutz für Privatpersonen & Familien</a>
+              </li>
+              <li><a href="#">Personenschutz für Unternehmen</a></li>
+              <li><a href="#">Bewaffneter Personenschutz</a></li>
+              <li><a href="#">Begleitschutz</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-4 wow fadeInDown" data-wow-delay="0.2s">
+            <h4>RÜSTUNGSINDUSTRIE & KRITIS</h4>
+            <ul>
+              <li><a href="#">Personenschutz für Führungskräfte</a></li>
+              <li><a href="#">Physische Penetrationstests</a></li>
+              <li><a href="#">Begleitschutz für Sondergut</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-4 wow fadeInUp" data-wow-delay="0.3s">
+            <h4>SEPARATWACHDIENST</h4>
+            <ul>
+              <li><a href="#">Sicherheitsberatung</a></li>
+              <li><a href="#">Objekt-, Werk- und Industrieschutz</a></li>
+              <li><a href="#">Event Security</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- row -->
+        <hr />
+        <div class="row footer-links wow fadeInUp">
+          <div class="col-md-3 col-sm-3">
+            <h4>Uber Uns</h4>
+            <ul>
+              <li><a href="#">Über Uns</a></li>
+              <li><a href="#">Qualitätsstandards</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-3">
+            <h4>KARRIERE</h4>
+            <ul>
+              <li><a href="Stellenangebote.html">Stellenangebote</a></li>
+              <li><a href="#">Ausbildungsangebot</a></li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-sm-6">
             <div class="row">
-               <!-- LEFT IMAGES -->
-               <div class="col-md-6 col-sm-6 wow fadeInRight">
-                  <div class="image-grid">
-                     <img src="images/our-company.png" class="img-responsive img-top" alt="">
+              <div class="col-md-6">
+                <div class="contact-item">
+                  <i class="fa fa-phone"></i>
+                  <div>
+                    <strong>Telefon</strong>
+                    <p><a href="tel:+49 40 87077222">+49 40 87077222</a></p>
                   </div>
-               </div>
-               <!-- RIGHT CONTENT -->
-               <div class="col-md-6 col-sm-6 wow fadeInLeft">
-                  <div class="content-box">
-                     <div class="section-label">
-                        <span class="dot"></span> UNTERNEHMEN
-                     </div>
-                     <h2>Unser Unternehmen</h2>
-                     <div class="info-item">
-                        <img src="images/checks.svg" alt=""> Zertifiziert gem. DIN EN ISO 9001:2015 Qualitätsmanagement
-                     </div>
-                     <div class="info-item">
-                        <img src="images/checks.svg" alt=""> Dienstleistungsausübung angelehnt an DIN ISO EN 77200 Standard für Sicherheitsdienstleister
-                     </div>
-                     <div class="info-item">
-                        <img src="images/checks.svg" alt=""> Dienstleistungsausübung angelehnt an DIN ISO EN 45001 Arbeitsschutzmaßnahmen
-                     </div>
-                     <div class="info-item">
-                        <img src="images/checks.svg" alt=""> IHK- Ausbildungsbetrieb
-                     </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fa fa-envelope"></i>
+                  <div>
+                    <strong>Mail</strong>
+                    <p>
+                      <a href="" mailto="info@ex-mil.de"> info@ex-mil.de</a>
+                    </p>
                   </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- company-section -->
-      <!-- team-section -->
-      <section class="team-section">
-         <div class="container">
-            <div class="row">
-               <!-- LEFT CONTENT -->
-               <div class="col-md-6 col-sm-6 wow fadeInRight">
-                  <div class="team-content">
-                     <div class="section-label">
-                        <span class="dot"></span> MITARBEITER 
-                     </div>
-                     <h2>Unsere Mitarbeiter</h2>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Erweitertes Führungszeugnis</div>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Behördlich registriert</div>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Mindestqualifiziert gem. §34a GewO</div>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Ersthelfer im Sanitätsdienst</div>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Brandschutz- und Evakuierungshelfer</div>
-                     <div class="info-item"><img src="images/checks.svg" alt=""> Waffenträger überprüft durch Waffenbehörde</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="contact-item">
+                  <i class="fa fa-map-marker"></i>
+                  <div>
+                    <strong>EX-MIL GmbH</strong>
+                    <p>Bramfelder Straße 123a D-22305 Hamburg</p>
                   </div>
-               </div>
-               <!-- RIGHT IMAGES -->
-               <div class="col-md-6 col-sm-6 wow fadeInLeft">
-                  <div class="image-wrapper">
-                     <!-- BIG IMAGE -->
-                     <div class="img-main">
-                        <img src="images/our-employees.png" class="img-responsive" alt="">
-                     </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fa fa-user"></i>
+                  <div>
+                    <strong>Vertreten durch:</strong>
+                    <p>Allen Simonian</p>
                   </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- team-section -->
-      <section class="cta-section">
-         <div class="container">
-            <div class="row cta-wrapper wow fadeInDown">
-               <!-- LEFT CONTENT -->
-               <div class="col-md-5 col-sm-6 cta-left">
-                  <div class="cta-content">
-                     <h2>Persönliche Beratung</h2>
-                     <p>
-                        Sind Sie an unseren Dienstleistungen interessiert und möchten eine maßgeschneiderte Lösung?
-                        Kontaktieren Sie uns, wir beraten Sie gerne!
-                     </p>
-                     <a href="#" class="btn cta-btn hvr-sink">KONTAKTIEREN</a>
-                  </div>
-               </div>
-               <!-- RIGHT IMAGE -->
-               <div class="col-md-7 col-sm-6 cta-right">
-                  <img src="images/personal-advice.png" class="img-responsive" alt="">
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- CTA Section -->
-      <footer class="footer">
-         <div class="container">
-            <!-- TOP -->
-            <div class="footer-top wow fadeInUp">
-               <div class="row">
-                  <!-- LOGO -->
-                  <div class="col-xs-6 col-md-6 col-sm-6">
-                     <div class="logo">
-                        <img src="images/logo.png" alt="">
-                     </div>
-                  </div>
-                  <!-- SOCIAL -->
-                  <div class="col-xs-6 col-md-6 col-sm-6 text-right social-icons">
-                     <a href="#"><i class="fa fa-linkedin-square"></i></a>
-                     <a href="#"><i class="fa fa-envelope"></i></a>
-                  </div>
-               </div>
-            </div>
-            <hr>
-            <!-- LINKS -->
-            <div class="row footer-links">
-               <div class="col-md-3 col-sm-4 wow fadeInUp">
-                  <h4>PERSONENSCHUTZ</h4>
-                  <ul>
-                     <li><a href="#">Personenschutz für Privatpersonen & Familien</a></li>
-                     <li><a href="#">Personenschutz für Unternehmen</a></li>
-                     <li><a href="#">Bewaffneter Personenschutz</a></li>
-                     <li><a href="#">Begleitschutz</a></li>
-                  </ul>
-               </div>
-               <div class="col-md-3 col-sm-4 wow fadeInDown" data-wow-delay="0.2s">
-                  <h4>RÜSTUNGSINDUSTRIE & KRITIS</h4>
-                  <ul>
-                     <li><a href="#">Personenschutz für Führungskräfte</a></li>
-                     <li><a href="#">Physische Penetrationstests</a></li>
-                     <li><a href="#">Begleitschutz für Sondergut</a></li>
-                  </ul>
-               </div>
-               <div class="col-md-3 col-sm-4 wow fadeInUp" data-wow-delay="0.3s">
-                  <h4>SEPARATWACHDIENST</h4>
-                  <ul>
-                     <li><a href="#">Sicherheitsberatung</a></li>
-                     <li><a href="#">Objekt-, Werk- und Industrieschutz</a></li>
-                     <li><a href="#">Event Security</a></li>
-                  </ul>
-               </div>
+                </div>
+              </div>
             </div>
             <!-- row -->
-            <hr>
-            <div class="row footer-links wow fadeInUp">
-               <div class="col-md-3 col-sm-3">
-                  <h4>Uber Uns</h4>
-                  <ul>
-                     <li><a href="#">Über Uns</a></li>
-                     <li><a href="#">Qualitätsstandards</a></li>
-                  </ul>
-               </div>
-               <div class="col-md-3 col-sm-3">
-                  <h4>KARRIERE</h4>
-                  <ul>
-                     <li><a href="Stellenangebote.html">Stellenangebote</a></li>
-                     <li><a href="#">Ausbildungsangebot</a></li>
-                  </ul>
-               </div>
-               <div class="col-md-6 col-sm-6">
-                  <div class="row">
-                     <div class="col-md-6">
-                        <div class="contact-item">
-                           <i class="fa fa-phone"></i>
-                           <div>
-                              <strong>Telefon</strong>
-                              <p><a href="tel:+49 40 87077222">+49 40 87077222</a></p>
-                           </div>
-                        </div>
-                        <div class="contact-item">
-                           <i class="fa fa-envelope"></i>
-                           <div>
-                              <strong>Mail</strong>
-                              <p><a href="" mailto="info@ex-mil.de"> info@ex-mil.de</a></p>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="col-md-6">
-                        <div class="contact-item">
-                           <i class="fa fa-map-marker"></i>
-                           <div>
-                              <strong>EX-MIL GmbH</strong>
-                              <p>Bramfelder Straße 123a D-22305 Hamburg</p>
-                           </div>
-                        </div>
-                        <div class="contact-item">
-                           <i class="fa fa-user"></i>
-                           <div>
-                              <strong>Vertreten durch:</strong>
-                              <p>Allen Simonian</p>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <!-- row -->
-               </div>
-               <!-- col -->
+          </div>
+          <!-- col -->
+        </div>
+        <!-- row -->
+      </div>
+      <!-- BOTTOM BAR -->
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-6">
+              <a href="#">Impressum</a>
+              <a href="#">Datenschutzerklärung</a>
             </div>
-            <!-- row -->
-         </div>
-         <!-- BOTTOM BAR -->
-         <div class="footer-bottom">
-            <div class="container">
-               <div class="row">
-                  <div class="col-sm-6">
-                     <a href="#">Impressum</a>
-                     <a href="#">Datenschutzerklärung</a>
-                  </div>
-                  <div class="col-sm-6 text-right">
-                     ©2026 - All Right Reserved. Ex-Mil
-                  </div>
-               </div>
+            <div class="col-sm-6 text-right">
+              ©2026 - All Right Reserved. Ex-Mil
             </div>
-         </div>
-      </footer>
-      <!-- footer -->
-      <script type="text/javascript" src="js/jquery.js"></script>
-      <script type="text/javascript" src="js/bootstrap.min.js"></script>
-      <script type="text/javascript" src="js/index.js"></script>
-      <script type="text/javascript" src="js/wow.js"></script>
-   </body>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer -->
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/index.js"></script>
+    <script type="text/javascript" src="js/wow.js"></script>
+  </body>
 </html>

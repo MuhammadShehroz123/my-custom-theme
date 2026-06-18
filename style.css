@@ -1,0 +1,12 @@
+/*
+Theme Name: EX MIL Home Theme
+Author: Muhammad Shehroz
+Version: 1.0
+*/
+
+.services-section .tab-content > .tab-pane {
+  display: none;
+}
+.services-section .tab-content > .tab-pane.active {
+  display: block;
+}

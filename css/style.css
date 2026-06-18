@@ -2,7 +2,6 @@ body {
      margin: 0;
      padding: 0;
      font-family: "Manrope", sans-serif;
-     padding-top: 80px;
 }
  .sub-title-headig{
      font-family: "Ubuntu Mono", monospace;
@@ -24,6 +23,11 @@ body {
      display: flex;
      justify-content: space-between;
      align-items: center;
+}
+ .header-flex > div:last-child {
+     display: flex;
+     align-items: center;
+     gap: 15px;
 }
  .logo {
      font-weight: 700;
@@ -146,6 +150,23 @@ body {
  .full-menu.active {
      display: block;
 }
+/* WordPress admin bar fix (logged-in view) */
+body.admin-bar .header {
+     top: 32px;
+}
+body.admin-bar .full-menu {
+     top: 112px;
+     height: calc(100% - 112px);
+}
+@media screen and (max-width: 782px) {
+     body.admin-bar .header {
+          top: 46px;
+     }
+     body.admin-bar .full-menu {
+          top: 126px;
+          height: calc(100% - 126px);
+     }
+}
 /* MENU STYLE */
  .menu-title {
      color: #29231B;
@@ -157,11 +178,21 @@ body {
      font-size: 16px;
 }
  .menu-item {
+     display: flex;
+     align-items: center;
+     width: 100%;
+     box-sizing: border-box;
      padding: 6px 40px;
      border-bottom: 1px solid #ddd;
      color: #29231B;
      font-size: 16px;
      font-weight: 500;
+     text-decoration: none;
+}
+ .menu-item:hover,
+ .menu-item:focus {
+     color: #29231B;
+     text-decoration: none;
 }
  .menu-item img{
      margin-right: 7px;
@@ -285,6 +316,12 @@ body {
      background: #2d2621;
      color: #fff;
      border: none;
+}
+.services-section .tab-content > .tab-pane {
+     display: none !important;
+}
+.services-section .tab-content > .tab-pane.active {
+     display: block !important;
 }
 /* Service Boxes */
  .service-box {
@@ -897,6 +934,15 @@ body {
 .contact-page {
     background: #ffffff;
     padding: 50px 0 70px;
+    padding-top: calc(50px + 76px);
+}
+body.admin-bar .contact-page {
+    padding-top: calc(50px + 76px + 32px);
+}
+@media screen and (max-width: 782px) {
+    body.admin-bar .contact-page {
+        padding-top: calc(50px + 76px + 46px);
+    }
 }
 .contact-page .contact-breadcrumb {
     font-size: 13px;
